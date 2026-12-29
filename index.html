@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lynetta Chao — Climate Policy &amp; Law</title>
+  <meta name="description" content="Lynetta Chao is a student at NYU Gallatin passionate about solving the climate crisis through policy and law." />
+  <meta name="theme-color" content="#F8F3E8" />
+
+  <!-- Social preview -->
+  <meta property="og:title" content="Lynetta Chao — Climate Policy &amp; Law" />
+  <meta property="og:description" content="Passionate about solving the climate crisis through policy and law." />
+  <meta property="og:type" content="website" />
+  <!-- TODO: once the site is live, add <meta property="og:image" content="https://YOUR-URL/assets/images/og.jpg" /> -->
+
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400..600;1,400..600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css?v=7" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <a class="nav__name" href="#home">Lynetta Chao</a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+      <span class="sr-only">Menu</span><span></span><span></span>
+    </button>
+    <nav aria-label="Primary">
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HOME ============ -->
+    <section class="hero" id="home">
+      <!-- Line-drawn mountains with a rising sun. Ridges draw in, the sun rises,
+           then rays turn slowly and mist drifts. Layers shift a little on scroll (js/main.js). -->
+      <svg class="hero__scene" viewBox="0 0 800 800" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <clipPath id="sun-clip"><circle cx="560" cy="300" r="92" /></clipPath>
+        </defs>
+
+        <!-- Sun (sits behind every range) -->
+        <g class="layer" data-depth="0.32">
+          <g class="sun">
+            <g class="sun__rays">
+              <path d="M560 168v-34M560 432v34M428 300h-34M692 300h34M467 207l-24-24M653 393l24 24M467 393l-24 24M653 207l24-24M510 178l-13-31M610 422l13 31M438 250l-31-13M682 350l31 13M438 350l-31 13M682 250l31-13M510 422l-13 31M610 178l13-31" />
+            </g>
+            <circle class="sun__rim draw" cx="560" cy="300" r="92" pathLength="1" />
+            <g class="sun__stripes" clip-path="url(#sun-clip)">
+              <path d="M460 318h200M460 336h200M460 352h200M460 366h200M460 378h200M460 389h200" />
+            </g>
+          </g>
+        </g>
+
+        <!-- Birds -->
+        <g class="layer" data-depth="0.2">
+          <g class="birds">
+            <path d="M300 210q9 -8 18 0q9 -8 18 0" />
+            <path d="M342 238q6 -5 12 0q6 -5 12 0" />
+          </g>
+        </g>
+
+        <!-- Back range -->
+        <g class="layer" data-depth="0.22">
+          <path class="range__fill" d="M0 480L70 440L130 470L220 380L280 420L380 300L460 380L560 420L640 340L720 270L800 330V800H0Z" />
+          <path class="range__line range--back draw" pathLength="1" d="M0 480L70 440L130 470L220 380L280 420L380 300L460 380L560 420L640 340L720 270L800 330" />
+          <path class="range__hatch draw" pathLength="1" d="M380 300L398 352M380 300L412 340M380 300L426 354M720 270L736 322M720 270L752 312M720 270L768 318" />
+          <path class="range__snow draw" pathLength="1" d="M352 336L366 326L378 338L392 324L408 340M694 304L708 294L720 306L734 292L748 306" />
+        </g>
+
+        <!-- Mist between ranges -->
+        <g class="layer" data-depth="0.16">
+          <path class="mist" d="M120 448h120M300 460h60M520 436h150" />
+        </g>
+
+        <!-- Middle range -->
+        <g class="layer" data-depth="0.12">
+          <path class="range__fill" d="M0 560L90 500L170 540L270 450L340 500L420 470L500 520L600 460L690 510L760 470L800 490V800H0Z" />
+          <path class="range__line range--mid draw" pathLength="1" d="M0 560L90 500L170 540L270 450L340 500L420 470L500 520L600 460L690 510L760 470L800 490" />
+          <path class="range__hatch draw" pathLength="1" d="M270 450L284 492M270 450L298 486M600 460L612 498M600 460L626 494" />
+        </g>
+
+        <!-- Mist -->
+        <g class="layer" data-depth="0.08">
+          <path class="mist mist--slow" d="M40 548h90M380 528h140M640 520h100" />
+        </g>
+
+        <!-- Front range -->
+        <g class="layer" data-depth="0.04">
+          <path class="range__fill" d="M0 640L120 590L210 610L300 540L380 600L470 620L560 570L650 610L740 580L800 600V800H0Z" />
+          <path class="range__line range--front draw" pathLength="1" d="M0 640L120 590L210 610L300 540L380 600L470 620L560 570L650 610L740 580L800 600" />
+          <path class="range__line range--water draw" pathLength="1" d="M60 690C200 670 320 710 460 690S700 670 800 690M140 730C260 715 380 745 520 728S720 712 800 728" />
+        </g>
+      </svg>
+
+      <div class="hero__inner">
+        <p class="label reveal">Portfolio — 2026</p>
+        <h1 class="hero__name reveal">
+          <span class="hero__first">Lynetta</span>
+          <span class="hero__last">Chao<span class="hero__dot">.</span></span>
+        </h1>
+        <p class="hero__pitch reveal">
+          Passionate about solving the climate crisis through <em>policy</em> and <em>law</em>.
+        </p>
+        <div class="hero__meta reveal">
+          <p class="label">NYU Gallatin School of Individualized Study</p>
+          <p class="label hero__coords">
+            <span>40.71° N · New York</span>
+            <span class="hero__sep" aria-hidden="true">—</span>
+            <span>38.91° N · DC Area</span>
+          </p>
+        </div>
+        <a class="hero__scroll reveal" href="#about">
+          <span class="label">Read on</span>
+          <svg viewBox="0 0 16 40" aria-hidden="true"><path d="M8 0v38M2 32l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ § 01 ABOUT ============ -->
+    <section class="section about" id="about">
+      <header class="section__head reveal">
+        <span class="section__num">§ 01</span>
+        <h2 class="section__title">About</h2>
+      </header>
+
+      <div class="about__grid">
+        <div class="about__text">
+          <p class="about__lead reveal">
+            I’m a student at NYU’s Gallatin School of Individualized Study, where I’ve designed my own concentration titled
+            <em>“Environmental Policy, Conservation, and Sustainable Business,”</em> alongside a minor in Social Entrepreneurship through NYU Stern and Wagner.
+          </p>
+          <p class="reveal">
+            I built this concentration to understand the ethics, the historical and current policies, the regulations, and the practical
+            solutions needed to address the climate crisis.
+          </p>
+          <p class="reveal about__seeking">
+            <span class="label">Now</span>
+            I’m currently seeking <strong>Summer 2027 internships</strong> in environmental policy and law.
+          </p>
+        </div>
+
+        <aside class="about__aside reveal">
+          <figure class="about__portrait">
+            <img src="assets/images/headshot.jpg" alt="Portrait of Lynetta Chao" width="900" height="1350" />
+          </figure>
+          <dl class="facts">
+            <div><dt>Studying</dt><dd>NYU Gallatin, B.A. ’28</dd></div>
+            <div><dt>Focus</dt><dd>Environmental Policy, Conservation, and Sustainable Business</dd></div>
+            <div><dt>Minor</dt><dd>Social Entrepreneurship, NYU Stern &amp; Wagner</dd></div>
+            <div><dt>Based in</dt><dd>New York, NY &amp; DC Area</dd></div>
+            <div><dt>Open to</dt><dd>Summer 2027 internships</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ § 02 WORK ============ -->
+    <section class="section work" id="work">
+      <header class="section__head reveal">
+        <span class="section__num">§ 02</span>
+        <h2 class="section__title">Selected Work</h2>
+      </header>
+
+      <!-- Each project is one <article class="case">. Copy/paste a block to add another.
+           Project images go in assets/images/ (about 1600×1000 px, jpg or webp). -->
+      <ol class="cases">
+
+        <!-- PROJECT: National Parks research paper -->
+        <li>
+          <article class="case reveal">
+            <a class="case__media case__media--cover" href="assets/docs/national-parks-paper.pdf" target="_blank" rel="noopener" aria-label="Read the paper (PDF, opens in a new tab)">
+              <span class="cover__top">
+                <span class="label">NYU · Conservation Science</span>
+                <span class="label">Research paper</span>
+              </span>
+              <span class="cover__title">Rethinking U.S. National Parks</span>
+              <span class="cover__bottom">
+                <span class="label">By Lynetta Chao</span>
+                <span class="label">Dec 2026</span>
+              </span>
+            </a>
+            <div class="case__body">
+              <p class="label case__num">Case 01 · Research paper</p>
+              <h3 class="case__title">The American Conservation Ideal: Rethinking U.S. National Parks in an International Context</h3>
+              <p class="case__desc">
+                Traces how America’s national parks were built on a “wilderness” ideal that separated people from nature and removed Indigenous Nations from their land.
+                The paper compares other countries’ models and proposes how U.S. parks could be redesigned.
+              </p>
+              <dl class="case__meta">
+                <div><dt>Course</dt><dd>Bridging Culture and Nature: An Introduction to Conservation Science, NYU</dd></div>
+                <div><dt>Covers</dt><dd>Yellowstone and the wilderness ideal · Co-management at Uluṟu-Kata Tjuṯa (Australia) · Abruzzo National Park (Italy) · Legal personhood for Te Urewera (New Zealand)</dd></div>
+                <div><dt>Methods</dt><dd>Historical and legal analysis, comparative policy analysis of international park models</dd></div>
+                <div><dt>Proposes</dt><dd>Full co-management with Indigenous Nations, backed by accountability; Indigenous oversight of park tourism; parks that reconnect people with nature</dd></div>
+              </dl>
+              <p class="case__links">
+                <a href="assets/docs/national-parks-paper.pdf" class="link" target="_blank" rel="noopener">Read the paper (PDF) <span aria-hidden="true">↗</span></a>
+              </p>
+            </div>
+          </article>
+        </li>
+
+        <!-- PROJECT: Anthropology research paper -->
+        <li>
+          <article class="case case--flip reveal">
+            <a class="case__media case__media--cover case__media--clay" href="assets/docs/aboriginal-conservation-paper.pdf" target="_blank" rel="noopener" aria-label="Read the paper (PDF, opens in a new tab)">
+              <span class="cover__top">
+                <span class="label">NYU · Anthropology</span>
+                <span class="label">Research paper</span>
+              </span>
+              <span class="cover__title">Caring for Country</span>
+              <span class="cover__bottom">
+                <span class="label">By Lynetta Chao</span>
+                <span class="label">May 2026</span>
+              </span>
+            </a>
+            <div class="case__body">
+              <p class="label case__num">Case 02 · Research paper</p>
+              <h3 class="case__title">Aboriginal and Western Competing Ontologies: Rethinking Environmental Conservation in Australia</h3>
+              <p class="case__desc">
+                Argues that Aboriginal land management, grounded in the Dreaming and in caring for Country, must be respected, funded, and built into Australian conservation,
+                with Aboriginal people as equal decision-makers rather than consultees.
+              </p>
+              <dl class="case__meta">
+                <div><dt>Course</dt><dd>Anthropology of Indigenous Australia</dd></div>
+                <div><dt>Covers</dt><dd>Aboriginal vs. Western views of nature · Land rights, Indigenous Protected Areas, and ranger programs · “Two-way” conservation in the Southern Tanami · Warlpiri fire management</dd></div>
+                <div><dt>Methods</dt><dd>Analysis of ethnographic and ecological research, including a satellite study of desert fire patterns</dd></div>
+                <div><dt>Finding</dt><dd>Restoring Indigenous cultural burning reduces large wildfires and supports biodiversity</dd></div>
+              </dl>
+              <p class="case__links">
+                <a href="assets/docs/aboriginal-conservation-paper.pdf" class="link" target="_blank" rel="noopener">Read the paper (PDF) <span aria-hidden="true">↗</span></a>
+              </p>
+            </div>
+          </article>
+        </li>
+
+        <!-- PROJECT: King Street urban heat field report -->
+        <li>
+          <article class="case reveal">
+            <a class="case__media case__media--cover case__media--olive" href="assets/docs/king-street-heat-report.pdf" target="_blank" rel="noopener" aria-label="Read the field report (PDF, 18 MB, opens in a new tab)">
+              <span class="cover__top">
+                <span class="label">University of Sydney</span>
+                <span class="label">Field report</span>
+              </span>
+              <span class="cover__title">Urban Heat on King Street</span>
+              <span class="cover__bottom">
+                <span class="label">By Lynetta Chao</span>
+                <span class="label">Apr 2026</span>
+              </span>
+            </a>
+            <div class="case__body">
+              <p class="label case__num">Case 03 · Field report</p>
+              <h3 class="case__title">Urban Heat Island Effects on King Street, Newtown</h3>
+              <p class="case__desc">
+                A field study of one of Sydney’s busiest commercial streets, where City data shows surface heat running 6–9°C above surrounding areas.
+                I documented what makes it hot and recommended how the City could cool it.
+              </p>
+              <dl class="case__meta">
+                <div><dt>Course</dt><dd>GEOS2121: Environmental and Resource Management, University of Sydney</dd></div>
+                <div><dt>Methods</dt><dd>On-site photo survey of 17 locations, mapped by theme · City of Sydney heat and thermal satellite data · Literature review</dd></div>
+                <div><dt>Found</dt><dd>Dark, heat-absorbing roads, paving, and roofs; sparse tree canopy compared with nearby residential streets</dd></div>
+                <div><dt>Recommends</dt><dd>Street trees in wide footpaths and curbside parking lanes; cool roofs over green roofs for faster, cheaper peak-heat reduction</dd></div>
+              </dl>
+              <p class="case__links">
+                <a href="assets/docs/king-street-heat-report.pdf" class="link" target="_blank" rel="noopener">Read the report (PDF, 18 MB) <span aria-hidden="true">↗</span></a>
+              </p>
+            </div>
+          </article>
+        </li>
+
+        <!-- PROJECT: IR Insider op-ed -->
+        <li>
+          <article class="case case--flip reveal">
+            <a class="case__media case__media--cover" href="https://www.irinsider.org/science-and-environment/lggaxfb2a0157fn94mvu6mgmx4915k" target="_blank" rel="noopener" aria-label="Read the op-ed on IR Insider (opens in a new tab)">
+              <span class="cover__top">
+                <span class="label">IR Insider</span>
+                <span class="label">Science &amp; Environment · Op-Ed</span>
+              </span>
+              <span class="cover__title">The Price of Trump’s Environmental Agenda</span>
+              <span class="cover__bottom">
+                <span class="label">By Lynetta Chao</span>
+                <span class="label">Nov 2026</span>
+              </span>
+            </a>
+            <div class="case__body">
+              <p class="label case__num">Case 04 · Published writing</p>
+              <h3 class="case__title">The Price of Trump’s Environmental Agenda</h3>
+              <p class="case__desc">
+                An op-ed for <em>IR Insider</em> arguing that the EPA’s shift toward deregulation under Administrator Lee Zeldin has real costs:
+                for public health, for household budgets, and most of all for the low-income communities and communities of color that are most exposed to pollution.
+              </p>
+              <dl class="case__meta">
+                <div><dt>Role</dt><dd>Author</dd></div>
+                <div><dt>Covers</dt><dd>Repeal of the 2024 power-plant carbon rule · Wetland rollbacks under the Clean Water Act after <em>Sackett v. EPA</em> · Cuts to EPA environmental justice offices</dd></div>
+                <div><dt>Methods</dt><dd>Policy research, cost–benefit comparison using EPA’s own figures, environmental justice analysis</dd></div>
+                <div><dt>Outcome</dt><dd>Published in IR Insider’s Science &amp; Environment section, November 2026</dd></div>
+              </dl>
+              <p class="case__links">
+                <a href="https://www.irinsider.org/science-and-environment/lggaxfb2a0157fn94mvu6mgmx4915k" class="link" target="_blank" rel="noopener">Read the op-ed <span aria-hidden="true">↗</span></a>
+              </p>
+            </div>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ § 03 EXPERIENCE ============ -->
+    <section class="section experience" id="experience">
+      <header class="section__head reveal">
+        <span class="section__num">§ 03</span>
+        <h2 class="section__title">Experience</h2>
+        <a class="link section__aside" href="assets/resume.pdf" target="_blank" rel="noopener">Download résumé <span aria-hidden="true">↓</span></a>
+      </header>
+
+      <!-- Each entry is one <li class="entry">. Copy one to add more; newest first. -->
+      <ol class="ledger">
+        <li class="entry reveal">
+          <p class="entry__date label">Sep 2026 — Dec 2026</p>
+          <div class="entry__body">
+            <h3 class="entry__role">District Office Intern</h3>
+            <p class="entry__org">Office of New York State Assembly Member Keith Powers · <span>New York, NY</span></p>
+            <ul class="entry__points">
+              <li>Drafted policy memos and talking points on community issues and legislative priorities.</li>
+              <li>Worked with constituents, elected officials, and government agencies, attended community and city/state agency meetings, and represented the Assembly Member at external events.</li>
+              <li>Created newsletter and social media graphics, and worked with staff on internal coordination and constituent services.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="entry reveal">
+          <p class="entry__date label">Sep 2026 — Oct 2026</p>
+          <div class="entry__body">
+            <h3 class="entry__role">Environmental &amp; Social Impact Research Intern</h3>
+            <p class="entry__org">A Better World Foundation</p>
+            <ul class="entry__points">
+              <li>Researched the environmental and social impact of sustainability-focused startups and social-impact ventures in clean technology, renewable energy, environmental restoration, health and wellness, and the circular economy.</li>
+              <li>Worked directly with CEO Mitchell J. Rabin to advance potential government adoption of Kiko Technology’s clean-water solution. I researched public-sector applications and contacted government officials and agencies about deployment opportunities.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="entry reveal">
+          <p class="entry__date label">Sep 2025 — Dec 2025</p>
+          <div class="entry__body">
+            <h3 class="entry__role">Strategic Workforce Planning Intern</h3>
+            <p class="entry__org">NYC Department of Environmental Protection · <span>New York, NY</span></p>
+            <ul class="entry__points">
+              <li>Compiled and analyzed workforce data for strategic planning, producing reports and process workflows in Excel, PowerPoint, SharePoint, SurveyMonkey, and Visio.</li>
+              <li>Drafted internal communications reaching <strong>6,000+ employees</strong>, coordinated recognition and wellness events, and analyzed employee feedback.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="entry reveal">
+          <p class="entry__date label">Oct 2024 — May 2025</p>
+          <div class="entry__body">
+            <h3 class="entry__role">Sustainability Leaders Fellow</h3>
+            <p class="entry__org">NYU Office of Sustainability · <span>New York, NY</span></p>
+            <ul class="entry__points">
+              <li>Selected for a cohort advancing climate advocacy, outreach, and sustainability education toward a climate-neutral campus.</li>
+              <li>Developed and proposed a sustainability initiative, <strong>which was accepted</strong>, to increase student use of the reusable container system in dining halls. I researched campus challenges, identified stakeholders, and designed an implementation and evaluation framework, informed by workshops with sustainability experts and community organizers.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Skills, from the résumé -->
+      <div class="toolkit reveal">
+        <h3 class="toolkit__title label">Toolkit</h3>
+        <dl class="toolkit__grid">
+          <div>
+            <dt>Skills</dt>
+            <dd><span class="item">Policy research &amp; analysis</span> <span class="item">Data analysis</span> <span class="item">Stakeholder engagement</span> <span class="item">Project management</span> <span class="item">Digital communications</span> <span class="item">Social media (Instagram, TikTok, YouTube)</span></dd>
+          </div>
+          <div>
+            <dt>Software</dt>
+            <dd><span class="item">Microsoft Office (Word, PowerPoint, Excel)</span> <span class="item">Google Workspace</span> <span class="item">Canva</span> <span class="item">Adobe Photoshop &amp; Illustrator</span></dd>
+          </div>
+          <div>
+            <dt>Certifications</dt>
+            <dd><span class="item">Fundamentals of GIS</span> <span class="item">Excel &amp; Copilot Fundamentals</span></dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd><span class="item">English</span> <span class="item">Mandarin Chinese</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ § 04 CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <header class="section__head reveal">
+        <span class="section__num">§ 04</span>
+        <h2 class="section__title">Contact</h2>
+      </header>
+
+      <div class="contact__grid">
+        <div class="contact__intro reveal">
+          <p class="contact__big">Let’s <em>talk.</em></p>
+          <p>Whether it’s a job or internship opportunity, a project, or a question, my inbox is open.</p>
+          <ul class="contact__list">
+            <li><span class="label">Email</span><a class="link" href="mailto:lyc8454@nyu.edu">lyc8454@nyu.edu</a></li>
+            <li><span class="label">LinkedIn</span><a class="link" href="https://www.linkedin.com/in/lynettachao" target="_blank" rel="noopener">linkedin.com/in/lynettachao <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Messages are delivered by Formspree (formspree.io) to Lynetta's inbox. -->
+        <form class="form reveal" action="https://formspree.io/f/mqpbndvr" method="POST" novalidate>
+          <div class="field">
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder=" " required />
+            <label for="f-name">Your name</label>
+          </div>
+          <div class="field">
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required />
+            <label for="f-email">Email</label>
+          </div>
+          <div class="field">
+            <textarea id="f-msg" name="message" rows="4" placeholder=" " required></textarea>
+            <label for="f-msg">Message</label>
+          </div>
+          <!-- Spam trap: hidden from people, bots fill it in -->
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button class="btn" type="submit">
+            <span>Send message</span>
+            <svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="label">© <span id="year">2026</span> Lynetta Chao</p>
+    <p class="label">New York · DC Area</p>
+    <a class="label link" href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="js/main.js?v=6" defer></script>
+</body>
+</html>
