@@ -556,6 +556,9 @@ em { font-style: italic; }
   transition: transform .8s var(--ease);
 }
 .case:hover .cover__title { transform: translateY(-4px); }
+/* Long titles: smaller type, wider measure; box grows rather than clipping */
+.case__media--cover { overflow: visible; min-height: auto; gap: 1.1rem; }
+.cover__title--long { font-size: clamp(1.45rem, .9rem + 1.9vw, 2.35rem); max-width: 17ch; }
 
 /* Toolkit items: dots only sit *between* items on the same line (js marks line starts) */
 .toolkit__grid dd { display: flex; flex-wrap: wrap; column-gap: 1.6em; row-gap: .2em; }
