@@ -351,6 +351,7 @@ em { font-style: italic; }
   gap: clamp(2rem, 5vw, 4.5rem);
   align-items: center;
 }
+.case--flip { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
 .case--flip .case__media { order: 2; }
 .case__media { aspect-ratio: 16 / 10; overflow: hidden; }
 .case__media img, .case__media .placeholder {
@@ -377,6 +378,7 @@ em { font-style: italic; }
 
 @media (max-width: 860px) {
   .case { grid-template-columns: 1fr; }
+  .case--flip { grid-template-columns: 1fr; }
   .case--flip .case__media { order: 0; }
 }
 
